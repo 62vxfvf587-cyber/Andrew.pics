@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ANDREW.PICS – Sports Photography</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b0b0b;
+      color: white;
+      text-align: center;
+    }
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    h1 {
+      letter-spacing: 0.3rem;
+      font-size: 3rem;
+    }
+    .sub {
+      text-transform: uppercase;
+      letter-spacing: 0.2rem;
+      color: #777;
+    }
+    .tag {
+      color: #aaa;
+      margin-top: 1rem;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .contact {
+      padding: 30px;
+    }
+    input, textarea {
+      width: 90%;
+      max-width: 400px;
+      padding: 10px;
+      margin: 8px 0;
+    }
+    button {
+      padding: 10px 20px;
+      background: #1db954;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ANDREW.PICS</h1>
+  <div class="sub">Sports Photography</div>
+  <div class="tag">Frozen motion. Real emotion.</div>
+</header>
+
+<section class="gallery">
+  <img src="https://images.unsplash.com/photo-1505842465776-3f8cfd0a1b2c" />
+  <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b" />
+  <img src="https://images.unsplash.com/photo-1505842465776-3f8cfd0a1b2c" />
+  <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b" />
+</section>
+
+<section class="contact">
+  <h2>Contact</h2>
+  <input placeholder="Name" />
+  <input placeholder="Email" />
+  <textarea placeholder="Message"></textarea><br/>
+  <button>Send</button>
+</section>
+
+</body>
+</html>
